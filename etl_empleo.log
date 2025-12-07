@@ -1,0 +1,674 @@
+2025-12-05 09:42:28,160 - INFO - ============================================================
+2025-12-05 09:42:28,161 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-05 09:42:28,161 - INFO - ============================================================
+2025-12-05 09:42:28,161 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-05 09:42:37,555 - INFO - Procesando y normalizando datos...
+2025-12-05 09:42:55,306 - INFO - ============================================================
+2025-12-05 09:42:55,307 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-05 09:42:55,314 - INFO - ============================================================
+2025-12-05 09:42:55,315 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-05 09:42:59,306 - INFO - Procesando y normalizando datos...
+2025-12-05 09:43:19,922 - INFO - ============================================================
+2025-12-05 09:43:19,922 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-05 09:43:19,922 - INFO - ============================================================
+2025-12-05 09:43:19,923 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-05 09:43:23,528 - INFO - Procesando y normalizando datos...
+2025-12-05 09:43:38,272 - INFO - ============================================================
+2025-12-05 09:43:38,273 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-05 09:43:38,273 - INFO - ============================================================
+2025-12-05 09:43:38,273 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-05 09:43:41,937 - INFO - Procesando y normalizando datos...
+2025-12-05 09:43:56,047 - INFO - ============================================================
+2025-12-05 09:43:56,047 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-05 09:43:56,048 - INFO - ============================================================
+2025-12-05 09:43:56,048 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-05 09:44:00,180 - INFO - Procesando y normalizando datos...
+2025-12-05 09:44:00,718 - INFO - Creando indicadores...
+2025-12-05 09:44:00,841 - INFO - Guardando datos procesados...
+2025-12-05 09:44:36,816 - INFO - ============================================================
+2025-12-05 09:44:36,817 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-05 09:44:36,817 - INFO - ============================================================
+2025-12-05 09:44:36,817 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-05 09:44:40,913 - INFO - Procesando y normalizando datos...
+2025-12-05 09:44:41,343 - INFO - Creando indicadores...
+2025-12-05 09:44:41,430 - INFO - Guardando datos procesados...
+2025-12-05 09:44:42,258 - INFO - Conectando a MySQL...
+2025-12-05 09:44:42,702 - INFO - Creando tabla en MySQL...
+2025-12-05 09:44:42,935 - INFO - Insertando datos en MySQL...
+2025-12-05 12:25:52,482 - INFO - ============================================================
+2025-12-05 12:25:52,483 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-05 12:25:52,484 - INFO - ============================================================
+2025-12-05 12:25:52,484 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-05 12:25:56,266 - INFO - Procesando y normalizando datos...
+2025-12-05 12:25:56,667 - INFO - Creando indicadores...
+2025-12-05 12:25:56,752 - INFO - Guardando CSV de muestra y estad�sticas...
+2025-12-05 12:25:56,980 - INFO - Conectando a MySQL...
+2025-12-05 12:25:57,134 - INFO - Creando tabla en MySQL...
+2025-12-05 12:25:57,184 - INFO - Insertando datos en MySQL...
+2025-12-05 12:25:57,481 - WARNING -    Verifica la conexi�n MySQL e intenta manualmente.
+2025-12-05 15:07:28,659 - INFO - ============================================================
+2025-12-05 15:07:28,660 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-05 15:07:28,660 - INFO - ============================================================
+2025-12-05 15:07:28,661 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-05 15:08:13,032 - INFO - ============================================================
+2025-12-05 15:08:13,033 - INFO - RECARGA ETL - DATOS CORREGIDOS (DESDE JSON LOCAL)
+2025-12-05 15:08:13,034 - INFO - ============================================================
+2025-12-05 15:08:13,034 - INFO - Cargando datos desde JSON local...
+2025-12-05 15:08:13,411 - INFO - Procesando y normalizando datos...
+2025-12-05 15:08:13,871 - INFO - Creando indicadores...
+2025-12-05 15:08:13,904 - INFO -     - Empleos formales: 4,809
+2025-12-05 15:08:13,905 - INFO -     - Empleos informales: 2,170
+2025-12-05 15:08:13,972 - INFO - Insertando datos en MySQL...
+2025-12-05 15:08:14,251 - INFO - Columnas a insertar: 35
+2025-12-05 15:08:15,365 - INFO -   - 5,000 / 6,979 registros insertados
+2025-12-05 15:08:15,743 - INFO - ============================================================
+2025-12-05 15:08:15,746 - INFO - ============================================================
+2025-12-05 15:08:15,747 - INFO - Resumen:
+2025-12-05 15:08:15,747 - INFO -   - Registros procesados: 6,979
+2025-12-05 15:08:15,747 - INFO -   - Per�odo: 2015 - 2025
+2025-12-05 15:08:15,749 - INFO -   - Municipios: 40
+2025-12-05 15:08:15,750 - INFO -   - BD SQL: empleos.empleos_sonora
+2025-12-05 15:08:15,753 - INFO -   - es_formal: 4,809 registros (1=formal, 0=otro)
+2025-12-05 15:08:15,754 - INFO -   - es_informal: 2,170 registros (1=informal, 0=otro)
+2025-12-05 15:08:15,754 - INFO -   - Valores permitidos: Solo 0 o 1
+2025-12-07 14:26:02,504 - INFO - ============================================================
+2025-12-07 14:26:02,505 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:26:02,505 - INFO - ============================================================
+2025-12-07 14:26:02,505 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-07 14:26:08,194 - INFO - Procesando y normalizando datos...
+2025-12-07 14:26:09,041 - INFO - Creando indicadores...
+2025-12-07 14:26:09,150 - INFO - Guardando CSV de muestra y estad�sticas...
+2025-12-07 14:26:09,424 - INFO - Conectando a MySQL...
+2025-12-07 14:26:10,120 - INFO - Creando tabla en MySQL...
+2025-12-07 14:26:10,378 - INFO - Insertando datos en MySQL...
+2025-12-07 14:26:10,822 - WARNING -    Verifica la conexi�n MySQL e intenta manualmente.
+2025-12-07 14:28:49,217 - INFO - ============================================================
+2025-12-07 14:28:49,218 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:28:49,218 - INFO - ============================================================
+2025-12-07 14:28:49,218 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-07 14:28:52,577 - INFO - Procesando y normalizando datos...
+2025-12-07 14:28:52,972 - INFO - Creando indicadores...
+2025-12-07 14:28:53,049 - INFO - Guardando CSV de muestra y estad�sticas...
+2025-12-07 14:28:53,299 - INFO - Conectando a MySQL...
+2025-12-07 14:28:53,447 - INFO - Creando tabla en MySQL...
+2025-12-07 14:28:53,603 - INFO - Insertando datos en MySQL...
+2025-12-07 14:28:53,803 - WARNING -    Verifica la conexi�n MySQL e intenta manualmente.
+2025-12-07 14:29:13,618 - INFO - ============================================================
+2025-12-07 14:29:13,619 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:29:13,619 - INFO - ============================================================
+2025-12-07 14:29:13,619 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-07 14:29:16,977 - INFO - Procesando y normalizando datos...
+2025-12-07 14:29:17,346 - INFO - Creando indicadores...
+2025-12-07 14:29:17,423 - INFO - Guardando CSV de muestra y estad�sticas...
+2025-12-07 14:29:17,656 - INFO - Conectando a MySQL...
+2025-12-07 14:29:17,800 - INFO - Creando tabla en MySQL...
+2025-12-07 14:29:17,930 - INFO - Insertando datos en MySQL...
+2025-12-07 14:29:17,954 - INFO -   Columns to insert: ['Approved Years ID', 'year', 'Classification of Formal and Informal Jobs of the First Activity ID', 'clasificacion_empleo', 'Economically Active Population ID', 'pea_clasificacion', 'State ID', 'entidad', 'Instruction Level ID', 'nivel_instruccion', 'Job Situation ID', 'situacion_empleo', 'Population Classification ID', 'clasificacion_poblacion', 'Sex ID', 'sexo', 'Population Sub Classification ID', 'subclasificacion_poblacion', 'Second Job ID', 'segundo_empleo', 'Schooling Years Range ID', 'rango_a�os_escolaridad', 'Quarter ID', 'quarter_str', 'Municipality ID', 'municipio', 'Occupation ID', 'ocupacion', 'Group ID', 'grupo', 'Category ID', 'categoria', 'Age Range ID', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_year', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:29:17,954 - INFO -   Total rows: 6979
+2025-12-07 14:29:18,114 - WARNING -    Verifica la conexi�n MySQL e intenta manualmente.
+2025-12-07 14:30:33,529 - INFO - ============================================================
+2025-12-07 14:30:33,530 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:30:33,530 - INFO - ============================================================
+2025-12-07 14:30:33,530 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-07 14:30:37,405 - INFO - Procesando y normalizando datos...
+2025-12-07 14:30:37,833 - INFO - Creando indicadores...
+2025-12-07 14:30:37,912 - INFO - Guardando CSV de muestra y estad�sticas...
+2025-12-07 14:30:38,124 - INFO - Conectando a MySQL...
+2025-12-07 14:30:38,279 - INFO - Creando tabla en MySQL...
+2025-12-07 14:30:38,439 - INFO - Insertando datos en MySQL...
+2025-12-07 14:30:38,482 - INFO -   Columns to insert: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_a�os_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_year', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:30:38,482 - INFO -   Total rows: 6979
+2025-12-07 14:30:38,659 - WARNING -    Verifica la conexi�n MySQL e intenta manualmente.
+2025-12-07 14:31:11,178 - INFO - ============================================================
+2025-12-07 14:31:11,178 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:31:11,178 - INFO - ============================================================
+2025-12-07 14:31:11,178 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-07 14:31:14,838 - INFO - Procesando y normalizando datos...
+2025-12-07 14:31:15,216 - INFO - Creando indicadores...
+2025-12-07 14:31:15,296 - INFO - Guardando CSV de muestra y estad�sticas...
+2025-12-07 14:31:15,498 - INFO - Conectando a MySQL...
+2025-12-07 14:31:15,653 - INFO - Creando tabla en MySQL...
+2025-12-07 14:31:15,762 - INFO - Insertando datos en MySQL...
+2025-12-07 14:31:15,788 - INFO -   Inserting columns: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_a�os_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:31:15,789 - INFO -   Total rows: 6979
+2025-12-07 14:31:15,908 - WARNING -    Verifica la conexi�n MySQL e intenta manualmente.
+2025-12-07 14:32:16,218 - INFO - ============================================================
+2025-12-07 14:32:16,219 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:32:16,219 - INFO - ============================================================
+2025-12-07 14:32:16,219 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-07 14:32:20,174 - INFO - Procesando y normalizando datos...
+2025-12-07 14:32:20,595 - INFO - Creando indicadores...
+2025-12-07 14:32:20,686 - INFO - Guardando CSV de muestra y estad�sticas...
+2025-12-07 14:32:20,913 - INFO - Conectando a MySQL...
+2025-12-07 14:32:21,085 - INFO - Creando tabla en MySQL...
+2025-12-07 14:32:21,215 - INFO - Insertando datos en MySQL...
+2025-12-07 14:32:21,262 - INFO -   Inserting columns: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_a�os_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:32:21,262 - INFO -   Total rows: 6979
+2025-12-07 14:32:21,484 - WARNING -    Verifica la conexi�n MySQL e intenta manualmente.
+2025-12-07 14:32:45,243 - INFO - ============================================================
+2025-12-07 14:32:45,243 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:32:45,243 - INFO - ============================================================
+2025-12-07 14:32:45,244 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-07 14:32:51,710 - INFO - Procesando y normalizando datos...
+2025-12-07 14:32:52,112 - INFO - Creando indicadores...
+2025-12-07 14:32:52,241 - INFO - Guardando CSV de muestra y estad�sticas...
+2025-12-07 14:32:52,475 - INFO - Conectando a MySQL...
+2025-12-07 14:32:52,622 - INFO - Creando tabla en MySQL...
+2025-12-07 14:32:52,711 - INFO - Insertando datos en MySQL...
+2025-12-07 14:32:52,712 - INFO - DEBUG: DataFrame shape: (6979, 35)
+2025-12-07 14:32:52,712 - INFO - DEBUG: All columns: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_a�os_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:32:52,723 - INFO - DEBUG: Valid columns found: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_a�os_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:32:52,735 - INFO -   Inserting columns: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_a�os_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:32:52,736 - INFO -   Total rows: 6979
+2025-12-07 14:32:52,868 - WARNING -    Verifica la conexi�n MySQL e intenta manualmente.
+2025-12-07 14:34:07,365 - INFO - ============================================================
+2025-12-07 14:34:07,365 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:34:07,365 - INFO - ============================================================
+2025-12-07 14:34:07,365 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-07 14:34:10,631 - INFO - Procesando y normalizando datos...
+2025-12-07 14:34:11,034 - INFO - Creando indicadores...
+2025-12-07 14:34:11,110 - INFO - Guardando CSV de muestra y estad�sticas...
+2025-12-07 14:34:11,297 - INFO - Conectando a MySQL...
+2025-12-07 14:34:11,432 - INFO - Creando tabla en MySQL...
+2025-12-07 14:34:11,517 - INFO - Insertando datos en MySQL...
+2025-12-07 14:34:11,517 - INFO - DEBUG: DataFrame shape: (6979, 35)
+2025-12-07 14:34:11,517 - INFO - DEBUG: All columns: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_a�os_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:34:11,530 - INFO - DEBUG: Valid columns found: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_a�os_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:34:11,542 - INFO -   Inserting columns: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_a�os_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:34:11,543 - INFO -   Total rows: 6979
+2025-12-07 14:34:11,663 - WARNING -    Verifica la conexi�n MySQL e intenta manualmente.
+2025-12-07 14:34:35,790 - INFO - ============================================================
+2025-12-07 14:34:35,791 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:34:35,791 - INFO - ============================================================
+2025-12-07 14:34:35,791 - INFO - Iniciando extracci�n de datos desde API...
+2025-12-07 14:34:39,296 - INFO - Procesando y normalizando datos...
+2025-12-07 14:34:58,166 - INFO - ============================================================
+2025-12-07 14:34:58,166 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:34:58,166 - INFO - ============================================================
+2025-12-07 14:34:58,166 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:35:01,807 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_143500.json
+2025-12-07 14:35:01,808 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:35:01,812 - INFO - Procesando y normalizando datos...
+2025-12-07 14:35:01,934 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:35:01,997 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:35:02,010 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:35:02,205 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:35:02,206 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:35:02,206 - INFO - Creando indicadores...
+2025-12-07 14:35:02,279 - INFO - ✓ Indicadores creados
+2025-12-07 14:35:02,281 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:35:02,449 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:35:02,473 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:35:02,473 - INFO - Conectando a MySQL...
+2025-12-07 14:35:02,613 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:35:02,614 - INFO - Creando tabla en MySQL...
+2025-12-07 14:35:02,783 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:35:02,786 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:35:02,786 - INFO - Insertando datos en MySQL...
+2025-12-07 14:35:02,813 - INFO -   Inserting columns: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:35:02,813 - INFO -   Total rows: 6979
+2025-12-07 14:35:02,931 - ERROR - ✗ Error al insertar datos: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:35:02,931 - ERROR - ✗ Error al insertar en MySQL: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:35:02,931 - WARNING - ⚠️  Los datos se guardaron en CSV pero NO en MySQL.
+2025-12-07 14:35:02,931 - WARNING -    Verifica la conexión MySQL e intenta manualmente.
+2025-12-07 14:35:02,931 - ERROR - ✗ Error crítico en ETL: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:35:18,144 - INFO - ============================================================
+2025-12-07 14:35:18,144 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:35:18,144 - INFO - ============================================================
+2025-12-07 14:35:18,144 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:35:21,981 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_143520.json
+2025-12-07 14:35:21,981 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:35:21,986 - INFO - Procesando y normalizando datos...
+2025-12-07 14:35:22,113 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:35:22,176 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:35:22,188 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:35:22,366 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:35:22,366 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:35:22,366 - INFO - Creando indicadores...
+2025-12-07 14:35:22,437 - INFO - ✓ Indicadores creados
+2025-12-07 14:35:22,439 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:35:22,684 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:35:22,707 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:35:22,707 - INFO - Conectando a MySQL...
+2025-12-07 14:35:22,862 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:35:22,863 - INFO - Creando tabla en MySQL...
+2025-12-07 14:35:22,951 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:35:22,954 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:35:22,954 - INFO - Insertando datos en MySQL...
+2025-12-07 14:35:22,978 - INFO -   Inserting columns: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:35:22,978 - INFO -   Total rows: 6979
+2025-12-07 14:35:23,125 - ERROR - ✗ Error al insertar datos: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:35:23,125 - ERROR - ✗ Error al insertar en MySQL: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:35:23,125 - WARNING - ⚠️  Los datos se guardaron en CSV pero NO en MySQL.
+2025-12-07 14:35:23,125 - WARNING -    Verifica la conexión MySQL e intenta manualmente.
+2025-12-07 14:35:23,125 - ERROR - ✗ Error crítico en ETL: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:35:54,965 - INFO - ============================================================
+2025-12-07 14:35:54,965 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:35:54,965 - INFO - ============================================================
+2025-12-07 14:35:54,965 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:35:58,172 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_143557.json
+2025-12-07 14:35:58,173 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:35:58,176 - INFO - Procesando y normalizando datos...
+2025-12-07 14:35:58,311 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:35:58,383 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:35:58,396 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:35:58,576 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:35:58,576 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:35:58,577 - INFO - Creando indicadores...
+2025-12-07 14:35:58,646 - INFO - ✓ Indicadores creados
+2025-12-07 14:35:58,648 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:35:58,813 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:35:58,836 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:35:58,836 - INFO - Conectando a MySQL...
+2025-12-07 14:35:58,976 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:35:58,977 - INFO - Creando tabla en MySQL...
+2025-12-07 14:35:59,091 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:35:59,094 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:35:59,094 - INFO - Insertando datos en MySQL...
+2025-12-07 14:35:59,120 - INFO -   Inserting columns: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:35:59,120 - INFO -   Total rows: 6979
+2025-12-07 14:35:59,257 - ERROR - ✗ Error al insertar datos: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:35:59,257 - ERROR - ✗ Error al insertar en MySQL: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:35:59,257 - WARNING - ⚠️  Los datos se guardaron en CSV pero NO en MySQL.
+2025-12-07 14:35:59,257 - WARNING -    Verifica la conexión MySQL e intenta manualmente.
+2025-12-07 14:35:59,258 - ERROR - ✗ Error crítico en ETL: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:36:11,113 - INFO - ============================================================
+2025-12-07 14:36:11,113 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:36:11,113 - INFO - ============================================================
+2025-12-07 14:36:11,113 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:36:14,313 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_143613.json
+2025-12-07 14:36:14,313 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:36:14,317 - INFO - Procesando y normalizando datos...
+2025-12-07 14:36:14,449 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:36:14,512 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:36:14,524 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:36:14,709 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:36:14,709 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:36:14,710 - INFO - Creando indicadores...
+2025-12-07 14:36:14,782 - INFO - ✓ Indicadores creados
+2025-12-07 14:36:14,785 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:36:14,947 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:36:14,970 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:36:14,971 - INFO - Conectando a MySQL...
+2025-12-07 14:36:15,110 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:36:15,110 - INFO - Creando tabla en MySQL...
+2025-12-07 14:36:15,195 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:36:15,199 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:36:15,199 - INFO - Insertando datos en MySQL...
+2025-12-07 14:36:15,226 - ERROR - ✗ Error crítico en ETL: [Errno 2] No such file or directory: '/tmp/insert_sql_debug.txt'
+2025-12-07 14:36:26,652 - INFO - ============================================================
+2025-12-07 14:36:26,653 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:36:26,653 - INFO - ============================================================
+2025-12-07 14:36:26,653 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:36:30,068 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_143629.json
+2025-12-07 14:36:30,068 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:36:30,073 - INFO - Procesando y normalizando datos...
+2025-12-07 14:36:30,209 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:36:30,272 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:36:30,285 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:36:30,461 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:36:30,461 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:36:30,461 - INFO - Creando indicadores...
+2025-12-07 14:36:30,532 - INFO - ✓ Indicadores creados
+2025-12-07 14:36:30,535 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:36:30,690 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:36:30,713 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:36:30,713 - INFO - Conectando a MySQL...
+2025-12-07 14:36:30,851 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:36:30,852 - INFO - Creando tabla en MySQL...
+2025-12-07 14:36:30,930 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:36:30,933 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:36:30,933 - INFO - Insertando datos en MySQL...
+2025-12-07 14:36:30,960 - INFO -   Inserting columns: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:36:30,960 - INFO -   Total rows: 6979
+2025-12-07 14:36:31,091 - ERROR - ✗ Error al insertar datos: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:36:31,091 - ERROR - ✗ Error al insertar en MySQL: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:36:31,092 - WARNING - ⚠️  Los datos se guardaron en CSV pero NO en MySQL.
+2025-12-07 14:36:31,092 - WARNING -    Verifica la conexión MySQL e intenta manualmente.
+2025-12-07 14:36:31,092 - ERROR - ✗ Error crítico en ETL: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:37:22,252 - INFO - ============================================================
+2025-12-07 14:37:22,253 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:37:22,253 - INFO - ============================================================
+2025-12-07 14:37:22,253 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:37:25,404 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_143724.json
+2025-12-07 14:37:25,404 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:37:25,407 - INFO - Procesando y normalizando datos...
+2025-12-07 14:37:25,534 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:37:25,597 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:37:25,608 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:37:25,788 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:37:25,788 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:37:25,788 - INFO - Creando indicadores...
+2025-12-07 14:37:25,859 - INFO - ✓ Indicadores creados
+2025-12-07 14:37:25,861 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:37:26,021 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:37:26,043 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:37:26,043 - INFO - Conectando a MySQL...
+2025-12-07 14:37:26,176 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:37:26,177 - INFO - Creando tabla en MySQL...
+2025-12-07 14:37:26,256 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:37:26,259 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:37:26,259 - INFO - Insertando datos en MySQL...
+2025-12-07 14:37:26,285 - INFO -   Inserting columns: ['year', 'quarter_str', 'quarter_num', 'mes', 'fecha_periodo', 'municipio', 'entidad', 'sexo', 'rango_edad', 'nivel_instruccion', 'clasificacion_poblacion', 'subclasificacion_poblacion', 'clasificacion_empleo', 'pea_clasificacion', 'situacion_empleo', 'ocupacion', 'grupo', 'categoria', 'segundo_empleo', 'rango_años_escolaridad', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'num_registros', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:37:26,286 - INFO -   Total rows: 6979
+2025-12-07 14:37:26,416 - ERROR - ✗ Error al insertar datos: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:37:26,416 - ERROR - ✗ Error al insertar en MySQL: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:37:26,417 - WARNING - ⚠️  Los datos se guardaron en CSV pero NO en MySQL.
+2025-12-07 14:37:26,417 - WARNING -    Verifica la conexión MySQL e intenta manualmente.
+2025-12-07 14:37:26,417 - ERROR - ✗ Error crítico en ETL: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:37:44,245 - INFO - ============================================================
+2025-12-07 14:37:44,245 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:37:44,245 - INFO - ============================================================
+2025-12-07 14:37:44,246 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:37:47,425 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_143746.json
+2025-12-07 14:37:47,425 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:37:47,430 - INFO - Procesando y normalizando datos...
+2025-12-07 14:37:47,556 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:37:47,621 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:37:47,634 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:37:47,828 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:37:47,828 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:37:47,829 - INFO - Creando indicadores...
+2025-12-07 14:37:47,899 - INFO - ✓ Indicadores creados
+2025-12-07 14:37:47,902 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:37:48,059 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:37:48,083 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:37:48,083 - INFO - Conectando a MySQL...
+2025-12-07 14:37:48,218 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:37:48,219 - INFO - Creando tabla en MySQL...
+2025-12-07 14:37:48,297 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:37:48,300 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:37:48,301 - INFO - Insertando datos en MySQL...
+2025-12-07 14:37:48,340 - INFO -   Inserting columns: ['year', 'quarter_str', 'quarter_num', 'mes', 'fecha_periodo', 'municipio', 'entidad', 'sexo', 'rango_edad', 'nivel_instruccion', 'clasificacion_poblacion', 'subclasificacion_poblacion', 'clasificacion_empleo', 'pea_clasificacion', 'situacion_empleo', 'ocupacion', 'grupo', 'categoria', 'segundo_empleo', 'rango_años_escolaridad', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'num_registros', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:37:48,340 - INFO -   Total rows: 6979
+2025-12-07 14:37:48,415 - ERROR - ✗ Error crítico en ETL: Must specify a fill 'value' or 'method'.
+2025-12-07 14:38:11,419 - INFO - ============================================================
+2025-12-07 14:38:11,419 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:38:11,419 - INFO - ============================================================
+2025-12-07 14:38:11,419 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:38:14,619 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_143813.json
+2025-12-07 14:38:14,619 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:38:14,623 - INFO - Procesando y normalizando datos...
+2025-12-07 14:38:14,753 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:38:14,820 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:38:14,833 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:38:15,021 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:38:15,022 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:38:15,022 - INFO - Creando indicadores...
+2025-12-07 14:38:15,101 - INFO - ✓ Indicadores creados
+2025-12-07 14:38:15,103 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:38:15,264 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:38:15,287 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:38:15,287 - INFO - Conectando a MySQL...
+2025-12-07 14:38:15,418 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:38:15,419 - INFO - Creando tabla en MySQL...
+2025-12-07 14:38:15,503 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:38:15,505 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:38:15,505 - INFO - Insertando datos en MySQL...
+2025-12-07 14:38:15,531 - INFO -   Inserting columns: ['year', 'quarter_str', 'quarter_num', 'mes', 'fecha_periodo', 'municipio', 'entidad', 'sexo', 'rango_edad', 'nivel_instruccion', 'clasificacion_poblacion', 'subclasificacion_poblacion', 'clasificacion_empleo', 'pea_clasificacion', 'situacion_empleo', 'ocupacion', 'grupo', 'categoria', 'segundo_empleo', 'rango_años_escolaridad', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'num_registros', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:38:15,531 - INFO -   Total rows: 6979
+2025-12-07 14:38:15,576 - ERROR - ✗ Error crítico en ETL: Must specify a fill 'value' or 'method'.
+2025-12-07 14:38:28,414 - INFO - ============================================================
+2025-12-07 14:38:28,414 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:38:28,414 - INFO - ============================================================
+2025-12-07 14:38:28,414 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:38:31,602 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_143830.json
+2025-12-07 14:38:31,603 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:38:31,606 - INFO - Procesando y normalizando datos...
+2025-12-07 14:38:31,733 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:38:31,796 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:38:31,808 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:38:31,994 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:38:31,994 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:38:31,995 - INFO - Creando indicadores...
+2025-12-07 14:38:32,063 - INFO - ✓ Indicadores creados
+2025-12-07 14:38:32,065 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:38:32,227 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:38:32,251 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:38:32,251 - INFO - Conectando a MySQL...
+2025-12-07 14:38:32,386 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:38:32,387 - INFO - Creando tabla en MySQL...
+2025-12-07 14:38:32,471 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:38:32,474 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:38:32,474 - INFO - Insertando datos en MySQL...
+2025-12-07 14:38:32,502 - INFO -   Inserting columns: ['year', 'quarter_str', 'quarter_num', 'mes', 'fecha_periodo', 'municipio', 'entidad', 'sexo', 'rango_edad', 'nivel_instruccion', 'clasificacion_poblacion', 'subclasificacion_poblacion', 'clasificacion_empleo', 'pea_clasificacion', 'situacion_empleo', 'ocupacion', 'grupo', 'categoria', 'segundo_empleo', 'rango_años_escolaridad', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'num_registros', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:38:32,502 - INFO -   Total rows: 6979
+2025-12-07 14:38:32,549 - ERROR - ✗ Error crítico en ETL: Must specify a fill 'value' or 'method'.
+2025-12-07 14:38:52,608 - INFO - ============================================================
+2025-12-07 14:38:52,608 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:38:52,608 - INFO - ============================================================
+2025-12-07 14:38:52,608 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:38:55,767 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_143854.json
+2025-12-07 14:38:55,767 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:38:55,770 - INFO - Procesando y normalizando datos...
+2025-12-07 14:38:55,902 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:38:55,968 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:38:55,981 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:38:56,163 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:38:56,164 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:38:56,164 - INFO - Creando indicadores...
+2025-12-07 14:38:56,230 - INFO - ✓ Indicadores creados
+2025-12-07 14:38:56,232 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:38:56,397 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:38:56,420 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:38:56,421 - INFO - Conectando a MySQL...
+2025-12-07 14:38:56,547 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:38:56,548 - INFO - Creando tabla en MySQL...
+2025-12-07 14:38:56,631 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:38:56,633 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:38:56,634 - INFO - Insertando datos en MySQL...
+2025-12-07 14:38:56,658 - INFO -   Inserting columns: ['year', 'quarter_str', 'quarter_num', 'mes', 'fecha_periodo', 'municipio', 'entidad', 'sexo', 'rango_edad', 'nivel_instruccion', 'clasificacion_poblacion', 'subclasificacion_poblacion', 'clasificacion_empleo', 'pea_clasificacion', 'situacion_empleo', 'ocupacion', 'grupo', 'categoria', 'segundo_empleo', 'rango_años_escolaridad', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'num_registros', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:38:56,658 - INFO -   Total rows: 6979
+2025-12-07 14:38:56,791 - ERROR - ✗ Error al insertar datos: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:38:56,791 - ERROR - ✗ Error al insertar en MySQL: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:38:56,791 - WARNING - ⚠️  Los datos se guardaron en CSV pero NO en MySQL.
+2025-12-07 14:38:56,791 - WARNING -    Verifica la conexión MySQL e intenta manualmente.
+2025-12-07 14:38:56,791 - ERROR - ✗ Error crítico en ETL: 1054 (42S22): Unknown column 'nan' in 'field list'
+2025-12-07 14:39:14,903 - INFO - ============================================================
+2025-12-07 14:39:14,903 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:39:14,903 - INFO - ============================================================
+2025-12-07 14:39:14,903 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:39:18,105 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_143917.json
+2025-12-07 14:39:18,105 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:39:18,109 - INFO - Procesando y normalizando datos...
+2025-12-07 14:39:18,232 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:39:18,297 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:39:18,310 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:39:18,493 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:39:18,493 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:39:18,493 - INFO - Creando indicadores...
+2025-12-07 14:39:18,565 - INFO - ✓ Indicadores creados
+2025-12-07 14:39:18,567 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:39:18,744 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:39:18,765 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:39:18,765 - INFO - Conectando a MySQL...
+2025-12-07 14:39:18,909 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:39:18,910 - INFO - Creando tabla en MySQL...
+2025-12-07 14:39:18,985 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:39:18,988 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:39:18,988 - INFO - Insertando datos en MySQL...
+2025-12-07 14:39:19,014 - INFO -   Inserting columns: ['year', 'quarter_str', 'quarter_num', 'mes', 'fecha_periodo', 'municipio', 'entidad', 'sexo', 'rango_edad', 'nivel_instruccion', 'clasificacion_poblacion', 'subclasificacion_poblacion', 'clasificacion_empleo', 'pea_clasificacion', 'situacion_empleo', 'ocupacion', 'grupo', 'categoria', 'segundo_empleo', 'rango_años_escolaridad', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'num_registros', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:39:19,014 - INFO -   Total rows: 6979
+2025-12-07 14:39:19,143 - ERROR - ✗ Error al insertar datos: 1406 (22001): Data too long for column 'quarter_str' at row 1
+2025-12-07 14:39:19,144 - ERROR - ✗ Error al insertar en MySQL: 1406 (22001): Data too long for column 'quarter_str' at row 1
+2025-12-07 14:39:19,144 - WARNING - ⚠️  Los datos se guardaron en CSV pero NO en MySQL.
+2025-12-07 14:39:19,144 - WARNING -    Verifica la conexión MySQL e intenta manualmente.
+2025-12-07 14:39:19,144 - ERROR - ✗ Error crítico en ETL: 1406 (22001): Data too long for column 'quarter_str' at row 1
+2025-12-07 14:39:48,323 - INFO - ============================================================
+2025-12-07 14:39:48,323 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:39:48,324 - INFO - ============================================================
+2025-12-07 14:39:48,324 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:39:52,019 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_143950.json
+2025-12-07 14:39:52,033 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:39:52,039 - INFO - Procesando y normalizando datos...
+2025-12-07 14:39:52,170 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:39:52,272 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:39:52,285 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:39:52,484 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:39:52,484 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:39:52,484 - INFO - Creando indicadores...
+2025-12-07 14:39:52,564 - INFO - ✓ Indicadores creados
+2025-12-07 14:39:52,567 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:39:52,746 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:39:52,769 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:39:52,769 - INFO - Conectando a MySQL...
+2025-12-07 14:39:52,958 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:39:52,959 - INFO - Creando tabla en MySQL...
+2025-12-07 14:39:53,058 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:39:53,060 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:39:53,061 - INFO - Insertando datos en MySQL...
+2025-12-07 14:39:53,088 - INFO -   Inserting columns: ['year', 'quarter_str', 'quarter_num', 'mes', 'fecha_periodo', 'municipio', 'entidad', 'sexo', 'rango_edad', 'nivel_instruccion', 'clasificacion_poblacion', 'subclasificacion_poblacion', 'clasificacion_empleo', 'pea_clasificacion', 'situacion_empleo', 'ocupacion', 'grupo', 'categoria', 'segundo_empleo', 'rango_años_escolaridad', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'num_registros', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:39:53,089 - INFO -   Total rows: 6979
+2025-12-07 14:39:53,272 - ERROR - ✗ Error al insertar datos: 1406 (22001): Data too long for column 'grupo' at row 19
+2025-12-07 14:39:53,273 - ERROR - ✗ Error al insertar en MySQL: 1406 (22001): Data too long for column 'grupo' at row 19
+2025-12-07 14:39:53,273 - WARNING - ⚠️  Los datos se guardaron en CSV pero NO en MySQL.
+2025-12-07 14:39:53,273 - WARNING -    Verifica la conexión MySQL e intenta manualmente.
+2025-12-07 14:39:53,273 - ERROR - ✗ Error crítico en ETL: 1406 (22001): Data too long for column 'grupo' at row 19
+2025-12-07 14:40:11,991 - INFO - ============================================================
+2025-12-07 14:40:11,991 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:40:11,991 - INFO - ============================================================
+2025-12-07 14:40:11,991 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:40:15,119 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_144014.json
+2025-12-07 14:40:15,119 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:40:15,123 - INFO - Procesando y normalizando datos...
+2025-12-07 14:40:15,249 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:40:15,309 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:40:15,321 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:40:15,494 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:40:15,494 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:40:15,494 - INFO - Creando indicadores...
+2025-12-07 14:40:15,561 - INFO - ✓ Indicadores creados
+2025-12-07 14:40:15,564 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:40:15,731 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:40:15,754 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:40:15,755 - INFO - Conectando a MySQL...
+2025-12-07 14:40:15,883 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:40:15,884 - INFO - Creando tabla en MySQL...
+2025-12-07 14:40:15,966 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:40:15,969 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:40:15,970 - INFO - Insertando datos en MySQL...
+2025-12-07 14:40:15,996 - INFO -   Inserting columns: ['year', 'quarter_str', 'quarter_num', 'mes', 'fecha_periodo', 'municipio', 'entidad', 'sexo', 'rango_edad', 'nivel_instruccion', 'clasificacion_poblacion', 'subclasificacion_poblacion', 'clasificacion_empleo', 'pea_clasificacion', 'situacion_empleo', 'ocupacion', 'grupo', 'categoria', 'segundo_empleo', 'rango_años_escolaridad', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'num_registros', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:40:15,997 - INFO -   Total rows: 6979
+2025-12-07 14:40:17,013 - INFO -   - 5000 / 6979 rows inserted
+2025-12-07 14:40:17,401 - INFO - ✓ Total: 6979 registros insertados en MySQL
+2025-12-07 14:40:17,405 - INFO - ✓ Datos cargados exitosamente en MySQL
+2025-12-07 14:40:17,405 - INFO - ============================================================
+2025-12-07 14:40:17,405 - INFO - ✓ ETL COMPLETADO EXITOSAMENTE
+2025-12-07 14:40:17,405 - INFO - ============================================================
+2025-12-07 14:40:17,406 - INFO - Resumen:
+2025-12-07 14:40:17,406 - INFO -   - Registros procesados: 6979
+2025-12-07 14:40:17,406 - INFO -   - Período: 2015 - 2025
+2025-12-07 14:40:17,407 - INFO -   - Municipios: 40
+2025-12-07 14:40:17,407 - INFO -   - CSV muestra: C:\Users\joel_\Downloads\Intro_final\data\processed
+2025-12-07 14:40:17,407 - INFO -   - BD SQL: empleos.empleos_sonora (6979 registros)
+2025-12-07 14:58:52,425 - INFO - ============================================================
+2025-12-07 14:58:52,426 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 14:58:52,426 - INFO - ============================================================
+2025-12-07 14:58:52,426 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 14:58:59,372 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_145858.json
+2025-12-07 14:58:59,372 - INFO - ✓ Total registros API: 9206
+2025-12-07 14:58:59,376 - INFO - Procesando y normalizando datos...
+2025-12-07 14:58:59,509 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 14:58:59,593 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 14:58:59,605 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 14:58:59,793 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 14:58:59,793 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 14:58:59,793 - INFO - Creando indicadores...
+2025-12-07 14:58:59,867 - INFO - ✓ Indicadores creados
+2025-12-07 14:58:59,869 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 14:59:00,033 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 14:59:00,056 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 14:59:00,056 - INFO - Conectando a MySQL...
+2025-12-07 14:59:00,315 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 14:59:00,317 - INFO - Creando tabla en MySQL...
+2025-12-07 14:59:00,465 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 14:59:00,468 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 14:59:00,469 - INFO - Insertando datos en MySQL...
+2025-12-07 14:59:00,495 - INFO -   Inserting columns: ['year', 'quarter_str', 'quarter_num', 'mes', 'fecha_periodo', 'municipio', 'entidad', 'sexo', 'rango_edad', 'nivel_instruccion', 'clasificacion_poblacion', 'subclasificacion_poblacion', 'clasificacion_empleo', 'pea_clasificacion', 'situacion_empleo', 'ocupacion', 'grupo', 'categoria', 'segundo_empleo', 'rango_años_escolaridad', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'num_registros', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 14:59:00,495 - INFO -   Total rows: 6979
+2025-12-07 14:59:01,543 - INFO -   - 5000 / 6979 rows inserted
+2025-12-07 14:59:01,922 - INFO - ✓ Total: 6979 registros insertados en MySQL
+2025-12-07 14:59:01,927 - INFO - ✓ Datos cargados exitosamente en MySQL
+2025-12-07 14:59:01,927 - INFO - ============================================================
+2025-12-07 14:59:01,927 - INFO - ✓ ETL COMPLETADO EXITOSAMENTE
+2025-12-07 14:59:01,927 - INFO - ============================================================
+2025-12-07 14:59:01,927 - INFO - Resumen:
+2025-12-07 14:59:01,927 - INFO -   - Registros procesados: 6979
+2025-12-07 14:59:01,927 - INFO -   - Período: 2015 - 2025
+2025-12-07 14:59:01,929 - INFO -   - Municipios: 40
+2025-12-07 14:59:01,929 - INFO -   - CSV muestra: C:\Users\joel_\Downloads\Intro_final\data\processed
+2025-12-07 14:59:01,929 - INFO -   - BD SQL: empleos.empleos_sonora (6979 registros)
+2025-12-07 15:09:55,123 - INFO - ============================================================
+2025-12-07 15:09:55,124 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 15:09:55,124 - INFO - ============================================================
+2025-12-07 15:09:55,124 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 15:09:58,809 - INFO - ✓ Datos raw guardados en: C:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_150957.json
+2025-12-07 15:09:58,817 - INFO - ✓ Total registros API: 9206
+2025-12-07 15:09:58,822 - INFO - Procesando y normalizando datos...
+2025-12-07 15:09:58,963 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 15:09:59,051 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 15:09:59,064 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 15:09:59,259 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 15:09:59,260 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 15:09:59,260 - INFO - Creando indicadores...
+2025-12-07 15:09:59,328 - INFO - ✓ Indicadores creados
+2025-12-07 15:09:59,330 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 15:09:59,496 - INFO - ✓ CSV muestra guardada: C:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 15:09:59,517 - INFO - ✓ Estadísticas guardadas: C:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 15:09:59,517 - INFO - Conectando a MySQL...
+2025-12-07 15:09:59,687 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 15:09:59,689 - INFO - Creando tabla en MySQL...
+2025-12-07 15:09:59,904 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 15:09:59,908 - INFO - ✓ SQL DDL guardado: C:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 15:09:59,908 - INFO - Insertando datos en MySQL...
+2025-12-07 15:09:59,935 - INFO -   Inserting columns: ['year', 'quarter_str', 'quarter_num', 'mes', 'fecha_periodo', 'municipio', 'entidad', 'sexo', 'rango_edad', 'nivel_instruccion', 'clasificacion_poblacion', 'subclasificacion_poblacion', 'clasificacion_empleo', 'pea_clasificacion', 'situacion_empleo', 'ocupacion', 'grupo', 'categoria', 'segundo_empleo', 'rango_años_escolaridad', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'num_registros', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 15:09:59,935 - INFO -   Total rows: 6979
+2025-12-07 15:10:01,089 - INFO -   - 5000 / 6979 rows inserted
+2025-12-07 15:10:01,477 - INFO - ✓ Total: 6979 registros insertados en MySQL
+2025-12-07 15:10:01,481 - INFO - ✓ Datos cargados exitosamente en MySQL
+2025-12-07 15:10:01,481 - INFO - ============================================================
+2025-12-07 15:10:01,481 - INFO - ✓ ETL COMPLETADO EXITOSAMENTE
+2025-12-07 15:10:01,481 - INFO - ============================================================
+2025-12-07 15:10:01,481 - INFO - Resumen:
+2025-12-07 15:10:01,481 - INFO -   - Registros procesados: 6979
+2025-12-07 15:10:01,482 - INFO -   - Período: 2015 - 2025
+2025-12-07 15:10:01,483 - INFO -   - Municipios: 40
+2025-12-07 15:10:01,483 - INFO -   - CSV muestra: C:\Users\joel_\Downloads\Intro_final\data\processed
+2025-12-07 15:10:01,483 - INFO -   - BD SQL: empleos.empleos_sonora (6979 registros)
+2025-12-07 15:15:55,667 - INFO - ============================================================
+2025-12-07 15:15:55,667 - INFO - INICIO ETL - EMPLEO INFORMAL EN SONORA (2015-2025)
+2025-12-07 15:15:55,668 - INFO - ============================================================
+2025-12-07 15:15:55,668 - INFO - Iniciando extracción de datos desde API...
+2025-12-07 15:15:59,318 - INFO - ✓ Datos raw guardados en: c:\Users\joel_\Downloads\Intro_final\data\raw\employments_tess_20251207_151558.json
+2025-12-07 15:15:59,322 - INFO - ✓ Total registros API: 9206
+2025-12-07 15:15:59,329 - INFO - Procesando y normalizando datos...
+2025-12-07 15:15:59,502 - INFO - ✓ DataFrame inicial: (9206, 40)
+2025-12-07 15:15:59,590 - INFO - ✓ Filtro temporal (2015-2025): 6979 registros
+2025-12-07 15:15:59,603 - INFO - ✓ Filtro geográfico (Sonora): 6979 registros
+2025-12-07 15:15:59,788 - INFO - ✓ Datos normalizados: (6979, 26)
+2025-12-07 15:15:59,788 - INFO - ✓ Columnas finales: ['year', 'clasificacion_empleo', 'pea_clasificacion', 'entidad', 'nivel_instruccion', 'situacion_empleo', 'clasificacion_poblacion', 'sexo', 'subclasificacion_poblacion', 'segundo_empleo', 'rango_años_escolaridad', 'quarter_str', 'municipio', 'ocupacion', 'grupo', 'categoria', 'rango_edad', 'num_registros', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'quarter_num', 'mes', 'fecha_periodo']
+2025-12-07 15:15:59,788 - INFO - Creando indicadores...
+2025-12-07 15:15:59,849 - INFO - ✓ Indicadores creados
+2025-12-07 15:15:59,851 - INFO - Guardando CSV de muestra y estadísticas...
+2025-12-07 15:16:00,014 - INFO - ✓ CSV muestra guardada: c:\Users\joel_\Downloads\Intro_final\data\processed\empleos_sonora_muestra.csv
+2025-12-07 15:16:00,038 - INFO - ✓ Estadísticas guardadas: c:\Users\joel_\Downloads\Intro_final\data\processed\data_stats.txt
+2025-12-07 15:16:00,038 - INFO - Conectando a MySQL...
+2025-12-07 15:16:00,182 - INFO - ✓ Base de datos 'empleos' lista
+2025-12-07 15:16:00,183 - INFO - Creando tabla en MySQL...
+2025-12-07 15:16:00,341 - INFO - ✓ Tabla 'empleos_sonora' creada
+2025-12-07 15:16:00,345 - INFO - ✓ SQL DDL guardado: c:\Users\joel_\Downloads\Intro_final\sql\create_table_empleos_sonora.sql
+2025-12-07 15:16:00,345 - INFO - Insertando datos en MySQL...
+2025-12-07 15:16:00,384 - INFO -   Inserting columns: ['year', 'quarter_str', 'quarter_num', 'mes', 'fecha_periodo', 'municipio', 'entidad', 'sexo', 'rango_edad', 'nivel_instruccion', 'clasificacion_poblacion', 'subclasificacion_poblacion', 'clasificacion_empleo', 'pea_clasificacion', 'situacion_empleo', 'ocupacion', 'grupo', 'categoria', 'segundo_empleo', 'rango_años_escolaridad', 'fuerza_trabajo', 'horas_trabajadas_semana', 'dias_trabajados_semana', 'salario_mensual_nominal', 'moe_fuerza_trabajo', 'num_registros', 'es_formal', 'es_informal', 'es_ocupado', 'es_desocupado', 'es_joven', 'es_adulto', 'es_mayor', 'es_mujer', 'es_hombre']
+2025-12-07 15:16:00,384 - INFO -   Total rows: 6979
+2025-12-07 15:16:01,428 - INFO -   - 5000 / 6979 rows inserted
+2025-12-07 15:16:01,802 - INFO - ✓ Total: 6979 registros insertados en MySQL
+2025-12-07 15:16:01,806 - INFO - ✓ Datos cargados exitosamente en MySQL
+2025-12-07 15:16:01,806 - INFO - ============================================================
+2025-12-07 15:16:01,806 - INFO - ✓ ETL COMPLETADO EXITOSAMENTE
+2025-12-07 15:16:01,806 - INFO - ============================================================
+2025-12-07 15:16:01,806 - INFO - Resumen:
+2025-12-07 15:16:01,806 - INFO -   - Registros procesados: 6979
+2025-12-07 15:16:01,807 - INFO -   - Período: 2015 - 2025
+2025-12-07 15:16:01,808 - INFO -   - Municipios: 40
+2025-12-07 15:16:01,808 - INFO -   - CSV muestra: c:\Users\joel_\Downloads\Intro_final\data\processed
+2025-12-07 15:16:01,808 - INFO -   - BD SQL: empleos.empleos_sonora (6979 registros)

@@ -1,0 +1,84 @@
+=== ESTADÍSTICAS DE DATOS ===
+Forma del dataset: (6979, 35)
+Período: 2015 - 2025
+Municipios: 40
+Rango de edad: 7
+
+Columnas:
+year                                   int64
+clasificacion_empleo                  object
+pea_clasificacion                     object
+entidad                               object
+nivel_instruccion                     object
+situacion_empleo                      object
+clasificacion_poblacion               object
+sexo                                  object
+subclasificacion_poblacion            object
+segundo_empleo                        object
+rango_años_escolaridad                object
+quarter_str                           object
+municipio                             object
+ocupacion                             object
+grupo                                 object
+categoria                             object
+rango_edad                            object
+num_registros                          int64
+fuerza_trabajo                         int64
+horas_trabajadas_semana              float64
+dias_trabajados_semana               float64
+salario_mensual_nominal              float64
+moe_fuerza_trabajo                   float64
+quarter_num                           object
+mes                                    int64
+fecha_periodo                 datetime64[ns]
+es_formal                              int64
+es_informal                            int64
+es_ocupado                             int64
+es_desocupado                          int64
+es_joven                               int64
+es_adulto                              int64
+es_mayor                               int64
+es_mujer                               int64
+es_hombre                              int64
+dtype: object
+
+Valores nulos:
+year                             0
+clasificacion_empleo             0
+pea_clasificacion                0
+entidad                          0
+nivel_instruccion                0
+situacion_empleo                 0
+clasificacion_poblacion          0
+sexo                             0
+subclasificacion_poblacion       0
+segundo_empleo                   0
+rango_años_escolaridad           0
+quarter_str                      0
+municipio                        0
+ocupacion                        0
+grupo                            0
+categoria                        0
+rango_edad                       0
+num_registros                    0
+fuerza_trabajo                   0
+horas_trabajadas_semana       6979
+dias_trabajados_semana        6979
+salario_mensual_nominal          0
+moe_fuerza_trabajo               0
+quarter_num                      0
+mes                              0
+fecha_periodo                    0
+es_formal                        0
+es_informal                      0
+es_ocupado                       0
+es_desocupado                    0
+es_joven                         0
+es_adulto                        0
+es_mayor                         0
+es_mujer                         0
+es_hombre                        0
+dtype: int64
+
+📍 NOTA: Los datos completos están en SQL.
+BD: empleos.empleos_sonora

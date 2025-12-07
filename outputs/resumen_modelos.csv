@@ -1,0 +1,4 @@
+Modelo,R²,RMSE,MAE
+Regresión OLS (Train),1.0,,
+Regresión OLS (Test),1.0,0.0,0.0
+Random Forest (Test),1.0,0.0,
