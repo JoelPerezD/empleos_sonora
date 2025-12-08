@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python3   Para borrar la tabla empleos_sonora si existe y ejecutarla de nuevo
 import mysql.connector
 from dotenv import load_dotenv
 import os

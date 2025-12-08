@@ -29,6 +29,11 @@
 ### Contexto
 Este proyecto es un análisis cuantitativo de los factores socioeconómicos que predicen la probabilidad de empleo informal en Sonora durante 2015-2025. Utilizamos **6,979 registros** de la ENOE (Encuesta Nacional de Ocupación y Empleo) extraídos de la API DataMexico y almacenados en MySQL.
 
+## Autor
+
+**Joel Perez**  
+Ciencia de Datos | Análisis de Datos
+
 ### Hallazgos Principales
 
 | # | Hallazgo | Dato Clave | Acción |
@@ -50,23 +55,23 @@ Este proyecto es un análisis cuantitativo de los factores socioeconómicos que 
 
 ### Archivos Entregados
 
-✅ **Python Scripts:** 2 archivos (1,000+ líneas)
+ **Python Scripts:** 2 archivos (1,000+ líneas)
   - 00_diagnostico_sql.py (utilidad MySQL)
   - 01_etl_empleo_sonora.py (ETL principal)
 
-✅ **Notebooks Jupyter:** 3 archivos (100+ celdas)
+ **Notebooks Jupyter:** 3 archivos (100+ celdas)
   - 01_exploracion_api_datamexico.ipynb (API validation)
   - 02_eda_empleo_sonora.ipynb (análisis exploratorio)
   - 03_modeling_empleo_sonora.ipynb (modelado ML)
 
-✅ **Documentación:** 3 archivos Markdown (2,568 líneas)
+ **Documentación:** 3 archivos Markdown (2,568 líneas)
   - README.md (guía completa)
 
-✅ **SQL Schema:** 1 archivo (113 líneas)
+ **SQL Schema:** 1 archivo (113 líneas)
   - create_table_empleos_sonora.sql (database + table + índices)
 
-✅ **Configuración:** requirements.txt + .env template
-✅ **Datos:** CSV (5 MB) + MySQL (6,979 registros)
+**Configuración:** requirements.txt + .env template
+ **Datos:** CSV (5 MB) + MySQL (6,979 registros)
 
 ---
 
@@ -83,12 +88,14 @@ Intro_final/
 ├──  SCRIPTS PYTHON (Principal):
 │   ├─ 00_diagnostico_sql.py (224 líneas)
 │   │  └─ Utilidad: Verificar conexión MySQL y diagnósticos
+|   |
 │   └─ 01_etl_empleo_sonora.py (850+ líneas)
 │      └─ ETL principal: Descarga API, procesa, carga MySQL
 │
 ├──  notebooks/
 │   ├─ 01_exploracion_api_datamexico.ipynb
-│   │  └─ Exploración y validación de API DataMexico
+│   │  └─ Exploración y validación de API DataMexico, se utilizo para ver como viene la informacion de la api de data mexico
+|   |
 │   ├─ 02_eda_empleo_sonora.ipynb (50+ celdas)
 │   │  └─ Análisis Exploratorio de Datos (EDA)
 │   └─ 03_modeling_empleo_sonora.ipynb (40+ celdas)
@@ -104,20 +111,7 @@ Intro_final/
 ├──  sql/
 │   └─ create_table_empleos_sonora.sql (113 líneas)
 │      └─ CREATE DATABASE y TABLE con índices
-│
-├──  outputs/
-│   ├─ 01_informalidad_serie_temporal.html
-│   ├─ 02_desempleo_vulnerabilidad.png
-│   ├─ 03_vulnerabilidad_sexo_edad.png
-│   ├─ 04_estacionalidad_heatmap.png
-│   ├─ 05_salarios_sector.png
-│   ├─ model_feature_importance.png
-│   ├─ model_residuals_diagnostic.png
-│   ├─ municipios_prioridad.csv
-│   ├─ grupos_vulnerables.csv
-│   ├─ model_feature_importance.csv
-│   └─ resumen_modelos.csv
-│
+
 ├──  CONFIGURACIÓN:
 │   ├─ requirements.txt (11 dependencias)
 │   ├─ .env (credenciales MySQL - No compartir)
@@ -130,14 +124,7 @@ Intro_final/
 | Archivo | Propósito | Líneas |
 |---------|-----------|--------|
 | **README.md** | Guía completa del proyecto ← **EMPEZAR AQUÍ** | 1,112 |
-| **FLUJO_EJECUCION.md** | Orden paso a paso (90-120 min) | 380 |
-
-
- **Archivos consolidados en README.md** (eliminados):
-- FLUJO_SQL.md (contenido en Sección 6)
-- RESUMEN_EJECUTIVO.md (contenido en Secciones 2, 8)
-- PROYECTO_COMPLETADO.md (contenido en Sección 1)
-- INDICE.md (contenido en Sección 2)
+| **FLUJO_EJECUCION.md** | Orden paso a paso | 380 |
 
 ---
 
@@ -488,7 +475,7 @@ ORDER BY fecha;
 
 ---
 
-## 📊 Análisis Exploratorio
+## Análisis Exploratorio
 
 ### EDA: 02_eda_empleo_sonora.ipynb
 
@@ -985,7 +972,7 @@ MySQL> EXIT;
 
 ##  Ejecución Paso a Paso
 
-### Opción 1: Ejecución Completa (RECOMENDADO) - 75-90 minutos
+### Opción 1: Ejecución Completa
 
 #### Paso 1: Validar MySQL esté corriendo
 
@@ -1009,7 +996,7 @@ sudo systemctl start mysql  # si no corre
 mysql -u root -p -e "SELECT VERSION();"
 ```
 
-#### Paso 2: Ejecutar ETL (25-30 minutos)
+#### Paso 2: Ejecutar ETL
 
 ```bash
 python 01_etl_empleo_sonora.py
@@ -1035,7 +1022,7 @@ python 01_etl_empleo_sonora.py
 
 **Archivo de log:** `etl_empleo.log` (revisar si hay errores)
 
-#### Paso 3: Ejecutar EDA (Análisis Exploratorio) - 15-20 minutos
+#### Paso 3: Ejecutar EDA (Análisis Exploratorio) 
 
 ```bash
 jupyter notebook notebooks/02_eda_empleo_sonora.ipynb
@@ -1057,7 +1044,7 @@ jupyter notebook notebooks/02_eda_empleo_sonora.ipynb
 - `municipios_prioridad.csv` - Ranking municipios
 - `grupos_vulnerables.csv` - Indicadores poblacionales
 
-#### Paso 4: Ejecutar Modelado - 15-20 minutos
+#### Paso 4: Ejecutar Modelado 
 
 ```bash
 jupyter notebook notebooks/03_modeling_empleo_sonora.ipynb
@@ -1450,12 +1437,5 @@ FLUJO DEL PROYECTO:
   Recomendaciones de Política Pública
 ```
 
----
-
-**Última actualización:** 7 de Diciembre 2025
-**Estado:**  COMPLETADO Y REPRODUCIBLE
-**Próxima revisión:** Q1 2026 (datos 2025 disponibles)
-
----
-
+----------------------------------------------------------------------------------------
 *Este proyecto es análisis académico sobre datos públicos del INEGI. No contiene información privada o protegida.*
