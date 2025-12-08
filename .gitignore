@@ -3,9 +3,6 @@
 .env.local
 .env.*.local
 
-# Sensitive files
-medium_draft.md
-
 # Python
 __pycache__/
 *.py[cod]
